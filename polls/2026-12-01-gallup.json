@@ -1,0 +1,25 @@
+{
+  "pollster": "Gallup",
+  "series": "Þjóðarpúlsinn",
+  "published": "2026-12-01",
+  "scope": "national",
+  "values": {
+    "B": 6.6,
+    "C": 9.0,
+    "D": 24.6,
+    "F": 4.5,
+    "J": 2.8,
+    "M": 17.1,
+    "P": 2.2,
+    "S": 28.0,
+    "V": 4.6,
+    "O": 0.6
+  },
+  "fieldwork": {
+    "start": "2026-11-02",
+    "end": "2026-11-30"
+  },
+  "sample": 4000,
+  "note": "Gallup Þjóðarpúlsinn, nóvembermæling. Birt í frétt RÚV 1. desember 2026. S 28,0 · D 24,6 · M 17,1 · C 9,0 (lægst mæling kjörtímabilsins) · B 6,6 · F 4,5 · V 4,6 (stærsti viðgangurinn, +1,1). J 2,8 og P 2,2 EKKI ÚTGEFIN í RÚV-frétt (7 flokka): forði frá síðustu mælingu sem SKJALAÐUR NÁLGUNARRÆTTUR, ásamt O = 0,6 sem afgangur (samning 100,4). RÚV segir vinnuvang 2.-30. október, en það er augljóslega misritun fyrir nóvember (mælingin miðast við miðjan nóvember, sbr. tilkynningu Ingvars Þóroddssonar); óstaðfest þangað til PDF Gallup liggur fyrir. Úrtak: RÚV segir \"rúmlega fjögur þúsund\" þátttakendur, töluvert minna en 12.906 í síðustu mælingu; óstaðfest í PDF. Stjórnarfylgi 41,5 (S+C+F), stjórnarandstaða 48,6, stuðningur við ríkisstjórn 45.",
+  "source": "https://www.ruv.is/frettir/innlent/2026-12-01-vidreisn-ekki-minni-fra-kosningum-494635"
+}
