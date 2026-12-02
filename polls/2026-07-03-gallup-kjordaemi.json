@@ -8,17 +8,53 @@
   },
   "scope": "constituency",
   "values": {
-    "s": {
-      "B": 7.7,
-      "C": 6.9,
-      "D": 30.5,
-      "F": 7.2,
-      "J": 2.1,
-      "M": 21.6,
+    "rvkn": {
+      "B": 1.2,
+      "C": 12.7,
+      "D": 20.7,
+      "F": 4.7,
+      "J": 3.5,
+      "M": 10.3,
+      "P": 6.1,
+      "S": 31.2,
+      "V": 8.9,
+      "O": 0.7
+    },
+    "rvks": {
+      "B": 2.7,
+      "C": 15.3,
+      "D": 23.3,
+      "F": 3.6,
+      "J": 5.1,
+      "M": 11.8,
       "P": 2.1,
-      "S": 18.4,
-      "V": 3.3,
-      "O": 0.2
+      "S": 30.5,
+      "V": 5.2,
+      "O": 0.4
+    },
+    "sv": {
+      "B": 3.5,
+      "C": 14.5,
+      "D": 27.8,
+      "F": 3.4,
+      "J": 6.0,
+      "M": 13.6,
+      "P": 2.1,
+      "S": 26.2,
+      "V": 2.6,
+      "O": 0.3
+    },
+    "nv": {
+      "B": 13.1,
+      "C": 5.7,
+      "D": 30.4,
+      "F": 4.3,
+      "J": 3.9,
+      "M": 18.5,
+      "P": 0.9,
+      "S": 20.7,
+      "V": 2.5,
+      "O": 0.0
     },
     "na": {
       "B": 12.2,
@@ -31,8 +67,20 @@
       "S": 26.0,
       "V": 9.4,
       "O": 0.1
+    },
+    "s": {
+      "B": 7.7,
+      "C": 6.9,
+      "D": 30.5,
+      "F": 7.2,
+      "J": 2.1,
+      "M": 21.6,
+      "P": 2.1,
+      "S": 18.4,
+      "V": 3.3,
+      "O": 0.2
     }
   },
-  "note": "Kjördæmatölur úr júnípúls (fylgiregin RÚV-samstarfsmiðla). Suðurkjördæmi: Víkurfréttir (vf.is, birt 3. júlí 2026); O = 100 − útgefin tölur = 0,2. Norðausturkjördæmi: Austurfrétt (birt 15. júlí 2026, n=432); O = 0,1 sem útreiknað afgangur.",
-  "source": "https://www.vf.is/frettir/sjalfstaedisflokkurinn-staerstur-i-sudurkjordaemi-3 , https://austurfrett.is/frettir/litlar-breytingar-a-fylgi-i-nordhausturkjoerdaemi"
+  "note": "Kjördæmatölur júnímæling Gallup, sama púls og 2026-07-02-gallup.json (gagnasöfnun 2026-06-01 til 2026-06-30). Áður skráð röð Víkurfréttir (s, na) endurspilað af gagnaveitunni að öllu jöfnuðu og nú víkkuð í öll sex kjördæmi. ÁKVARÐIÐ ÚR GAGNAVEITU GALLUP (Looker-gagnaborð gogn.gallup.is, spurning 10482 × kjördæmi 6220): vigtuð hlutfall ákveðinna svarenda (án auðra, óákveðinna og þeirra sem kjósa ekki); Lýðræðisflokkurinn og aðrir flokkar/listar í O-afangi. Bylgjur: 01, 08, 15, 22, 29. Óvigt fjöldi ákveðinna svarenda: rvkn 704, rvks 692, sv 1178, nv 349, na 461, s 508. Landsprófun: þjóðtölur dregins saman af vígtingu endurspila útgefin landsgildi Gallup (mest 0,7 prósentustig frávik).",
+  "source": "https://www.gallup.is/nidurstodur/thjodarpuls/fylgi-flokka-til-althingis/"
 }
