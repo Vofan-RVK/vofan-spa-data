@@ -1,0 +1,20 @@
+{
+  "pollster": "Gallup",
+  "series": "Þjóðarpúlsinn",
+  "published": "2026-12-01",
+  "fieldwork": {
+    "start": "2026-11-02",
+    "end": "2026-11-30"
+  },
+  "scope": "constituency",
+  "values": {
+    "rvkn": { "B": 3.9, "C": 9.2, "D": 19.3, "F": 2.4, "J": 7.4, "M": 11.6, "P": 4.3, "S": 32.0, "V": 8.9, "O": 1.0 },
+    "rvks": { "B": 3.8, "C": 12.0, "D": 21.3, "F": 4.8, "J": 5.2, "M": 13.2, "P": 2.8, "S": 32.5, "V": 4.0, "O": 0.4 },
+    "sv":   { "B": 4.7, "C": 11.8, "D": 28.0, "F": 3.4, "J": 2.1, "M": 18.7, "P": 1.4, "S": 27.0, "V": 2.5, "O": 0.4 },
+    "nv":   { "B": 13.0, "C": 5.3, "D": 23.1, "F": 3.7, "J": 1.3, "M": 19.9, "P": 1.9, "S": 26.0, "V": 5.7, "O": 0.1 },
+    "na":   { "B": 10.3, "C": 4.1, "D": 21.6, "F": 7.2, "J": 0.9, "M": 22.0, "P": 0.8, "S": 27.0, "V": 5.8, "O": 0.3 },
+    "s":    { "B": 10.2, "C": 5.5, "D": 30.8, "F": 6.7, "J": 0.3, "M": 19.6, "P": 1.4, "S": 22.0, "V": 2.8, "O": 0.7 }
+  },
+  "note": "Kjördæmatölur nóvemberpúls, sama púls og 2026-12-01-gallup.json (gagnasöfnun 2.-30. nóvember 2026). ÁKVARÐIÐ ÚR GAGNAVEITU GALLUP (Looker-gagnaborð gogn.gallup.is, bylgjur 2., 9., 16., 23. og 30. nóvember), ekki birt af RÚV-samstarfsmiðlum enn sem komið er 2. desember: vigtuð hlutfall ákveðinna svarenda (án auðra, óákveðinna og þeirra sem kjósa ekki); Lýðræðisflokkurinn og aðrir flokkar/listar í O-afangi. Óvigt fjöldi ákveðinna svarenda: rvkn 647, rvks 605, sv 1050, nv 297, na 392, s 501. Samkvæmt mælingunni fær V þingmann í Reykjavíkurkjördæmi norður (V 8,9 í rvkn á móti 5,8 í NA) í stað NA-sætis októbermælingar; sbr. frétt Gallup „Vinsti græn í sókn“ 2. desember 2026. Kirkjumælingar samstarfsmiðla RÚV (Austurfrétt o.s.frv.) brestast venjulega seinni hluta mánaðar og ættu að staðfesta hlutmælingarnar.",
+  "source": "https://www.gallup.is/nidurstodur/thjodarpuls/fylgi-flokka-til-althingis/"
+}
