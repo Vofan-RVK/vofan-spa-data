@@ -1,0 +1,86 @@
+{
+  "pollster": "Gallup",
+  "series": "Þjóðarpúlsinn",
+  "published": "2026-06-02",
+  "fieldwork": {
+    "start": "2026-04-30",
+    "end": "2026-05-31"
+  },
+  "scope": "constituency",
+  "values": {
+    "rvkn": {
+      "B": 2.7,
+      "C": 13.4,
+      "D": 20.0,
+      "F": 4.0,
+      "J": 2.6,
+      "M": 8.8,
+      "P": 3.1,
+      "S": 36.9,
+      "V": 8.0,
+      "O": 0.5
+    },
+    "rvks": {
+      "B": 3.5,
+      "C": 11.9,
+      "D": 24.5,
+      "F": 4.3,
+      "J": 4.2,
+      "M": 15.0,
+      "P": 1.6,
+      "S": 30.8,
+      "V": 3.9,
+      "O": 0.3
+    },
+    "sv": {
+      "B": 5.2,
+      "C": 12.5,
+      "D": 25.7,
+      "F": 3.9,
+      "J": 2.0,
+      "M": 18.8,
+      "P": 2.3,
+      "S": 27.5,
+      "V": 1.7,
+      "O": 0.4
+    },
+    "nv": {
+      "B": 14.3,
+      "C": 7.8,
+      "D": 18.6,
+      "F": 4.1,
+      "J": 3.7,
+      "M": 20.4,
+      "P": 1.0,
+      "S": 22.7,
+      "V": 7.2,
+      "O": 0.2
+    },
+    "na": {
+      "B": 12.5,
+      "C": 8.2,
+      "D": 15.1,
+      "F": 3.1,
+      "J": 2.3,
+      "M": 21.4,
+      "P": 1.7,
+      "S": 28.6,
+      "V": 6.9,
+      "O": 0.2
+    },
+    "s": {
+      "B": 9.4,
+      "C": 5.7,
+      "D": 30.2,
+      "F": 4.5,
+      "J": 1.9,
+      "M": 23.7,
+      "P": 0.5,
+      "S": 21.1,
+      "V": 2.9,
+      "O": 0.1
+    }
+  },
+  "note": "Kjördæmatölur maímæling Gallup, sama púls og 2026-06-02-gallup.json (gagnasöfnun 2026-04-30 til 2026-05-31). Fyrsta skráning kjördæmatalna fyrir þessa mælingu. ÁKVARÐIÐ ÚR GAGNAVEITU GALLUP (Looker-gagnaborð gogn.gallup.is, spurning 10482 × kjördæmi 6220): vigtuð hlutfall ákveðinna svarenda (án auðra, óákveðinna og þeirra sem kjósa ekki); Lýðræðisflokkurinn og aðrir flokkar/listar í O-afangi. Bylgjur: 01, 04, 11, 18, 25. Óvigt fjöldi ákveðinna svarenda: rvkn 856, rvks 798, sv 1283, nv 389, na 505, s 565. Landsprófun: þjóðtölur dregins saman af vígtingu endurspila útgefin landsgildi Gallup (mest 0,7 prósentustig frávik).",
+  "source": "https://www.gallup.is/nidurstodur/thjodarpuls/fylgi-flokka-til-althingis/"
+}
