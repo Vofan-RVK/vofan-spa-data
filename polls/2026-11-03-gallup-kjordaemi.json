@@ -8,6 +8,54 @@
   },
   "scope": "constituency",
   "values": {
+    "rvkn": {
+      "B": 1.6,
+      "C": 10.6,
+      "D": 21.4,
+      "F": 2.0,
+      "J": 5.9,
+      "M": 10.3,
+      "P": 5.1,
+      "S": 36.5,
+      "V": 5.6,
+      "O": 1.0
+    },
+    "rvks": {
+      "B": 2.0,
+      "C": 15.1,
+      "D": 20.0,
+      "F": 3.8,
+      "J": 4.4,
+      "M": 13.2,
+      "P": 2.3,
+      "S": 34.9,
+      "V": 4.1,
+      "O": 0.2
+    },
+    "sv": {
+      "B": 4.9,
+      "C": 10.6,
+      "D": 27.6,
+      "F": 3.0,
+      "J": 1.7,
+      "M": 19.0,
+      "P": 1.8,
+      "S": 29.5,
+      "V": 1.5,
+      "O": 0.4
+    },
+    "nv": {
+      "B": 14.7,
+      "C": 7.9,
+      "D": 24.8,
+      "F": 7.3,
+      "J": 1.6,
+      "M": 15.0,
+      "P": 1.2,
+      "S": 23.3,
+      "V": 4.4,
+      "O": -0.2
+    },
     "na": {
       "B": 12.2,
       "C": 5.5,
@@ -19,8 +67,20 @@
       "S": 25.5,
       "V": 7.9,
       "O": 0.1
+    },
+    "s": {
+      "B": 9.6,
+      "C": 6.6,
+      "D": 31.9,
+      "F": 5.3,
+      "J": 1.1,
+      "M": 24.3,
+      "P": 0.7,
+      "S": 19.3,
+      "V": 0.8,
+      "O": 0.4
     }
   },
-  "note": "Kjördæmatölur úr októberpúls (fylgiregin RÚV-samstarfsmiðla), sama púls og 2026-11-03-gallup.json (gagnasöfnun 29. september til 1. nóvember). Norðausturkjördæmi: Austurfrétt birt 18. nóvember 2026, n=419; O = 100 − útgefin tölur = 0,1. Septemberpúlsinn (S 34,6) virðist hafi verið frávik — októberniðurstöðurnar svipuð ágústmælingu. Samkvæmt mælingunni fær VG þingmann í NA á kostnað S.",
-  "source": "https://austurfrett.is/frettir/samfylkingin-tapar-fylgi-og-sjalfstaedhisflokkurinn-baetir-vidh-sig"
+  "note": "Kjördæmatölur októbermæling Gallup, sama púls og 2026-11-03-gallup.json (gagnasöfnun 2026-09-29 til 2026-11-01). Áður skráð röð Austurfrétt (na) endurspilað af gagnaveitunni að öllu jöfnuðu og nú víkkuð í öll sex kjördæmi. ÁKVARÐIÐ ÚR GAGNAVEITU GALLUP (Looker-gagnaborð gogn.gallup.is, spurning 10482 × kjördæmi 6220): vigtuð hlutfall ákveðinna svarenda (án auðra, óákveðinna og þeirra sem kjósa ekki); Lýðræðisflokkurinn og aðrir flokkar/listar í O-afangi. Bylgjur: 01, 05, 12, 19, 26. Óvigt fjöldi ákveðinna svarenda: rvkn 750, rvks 729, sv 1228, nv 337, na 445, s 576. Landsprófun: þjóðtölur dregins saman af vígtingu endurspila útgefin landsgildi Gallup (mest 0,7 prósentustig frávik).",
+  "source": "https://www.gallup.is/nidurstodur/thjodarpuls/fylgi-flokka-til-althingis/"
 }
