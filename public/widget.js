@@ -102,13 +102,17 @@ function leaderOf(constit) {
   return best;
 }
 
+/* v3.13: kosningaþátttaka hvers kjördæmis við Alþingiskosningarnar 2024
+   (Hagstofa Íslands, Hagtíðindi 15.9.2025, mynd 5; sjá anchors/turnout-2024.json).
+   Atkvæðamassi kjördæmis = voters × turnout: kjördæmi með hærri þátttöku
+   vegur þyngri í landsútreikningi og jöfnunarsætaskipan, eins og á kosningadegi. */
 const CONSTITUENCIES = [
-  { id: "rvkn", abbr: "RN", name: "Reykjavíkurkjördæmi norður", short: "Reykjavík norður", seats: 9, total: 11, voters: 46073 },
-  { id: "rvks", abbr: "RS", name: "Reykjavíkurkjördæmi suður", short: "Reykjavík suður", seats: 9, total: 11, voters: 45584 },
-  { id: "sv", abbr: "SV", name: "Suðvesturkjördæmi", seats: 12, total: 14, voters: 69544 },
-  { id: "nv", abbr: "NV", name: "Norðvesturkjördæmi", seats: 6, total: 7, voters: 21521 },
-  { id: "na", abbr: "NA", name: "Norðausturkjördæmi", seats: 9, total: 10, voters: 29620 },
-  { id: "s", abbr: "SU", name: "Suðurkjördæmi", seats: 9, total: 10, voters: 36143 },
+  { id: "rvkn", abbr: "RN", name: "Reykjavíkurkjördæmi norður", short: "Reykjavík norður", seats: 9, total: 11, voters: 46073, turnout: 78.8 },
+  { id: "rvks", abbr: "RS", name: "Reykjavíkurkjördæmi suður", short: "Reykjavík suður", seats: 9, total: 11, voters: 45584, turnout: 79.1 },
+  { id: "sv", abbr: "SV", name: "Suðvesturkjördæmi", seats: 12, total: 14, voters: 69544, turnout: 81.7 },
+  { id: "nv", abbr: "NV", name: "Norðvesturkjördæmi", seats: 6, total: 7, voters: 21521, turnout: 83.0 },
+  { id: "na", abbr: "NA", name: "Norðausturkjördæmi", seats: 9, total: 10, voters: 29620, turnout: 79.9 },
+  { id: "s", abbr: "SU", name: "Suðurkjördæmi", seats: 9, total: 10, voters: 36143, turnout: 79.0 },
 ];
 
 const PARTIES = [
@@ -222,7 +226,7 @@ function simulate(polls, sigmaNat, sigmaDist, seed) {
       }
       const share = row.map((v) => (v / tot) * 100);
       shares.push(share);
-      const w = CONSTITUENCIES[c].voters;
+      const w = CONSTITUENCIES[c].voters * CONSTITUENCIES[c].turnout; /* v3.13: atkvæðamassi = kjósendur × kosningaþátttaka */
       votesC.push(share.map((sh) => (sh / 100) * w));
       for (let i = 0; i < P; i++) natVotes[i] += (share[i] / 100) * w;
       allVotes += w;
@@ -336,12 +340,12 @@ function allocateSeats(polls) {
   const P = PARTIES.length;
   const C = CONSTITUENCIES.length;
   const votesC = CONSTITUENCIES.map((c, ci) =>
-    polls[c.id].map((sh) => (sh / 100) * c.voters));
+    polls[c.id].map((sh) => (sh / 100) * c.voters * c.turnout));
   const natVotes = new Array(P).fill(0);
   let allVotes = 0;
   for (let c = 0; c < C; c++) {
     for (let i = 0; i < P; i++) natVotes[i] += votesC[c][i];
-    allVotes += CONSTITUENCIES[c].voters;
+    allVotes += CONSTITUENCIES[c].voters * CONSTITUENCIES[c].turnout;
   }
   const natShare = natVotes.map((v) => (v / allVotes) * 100);
   const qualified = natShare.map((sh, i) => i !== NO_SEAT && sh >= NAT_THRESHOLD);
@@ -426,15 +430,15 @@ function mapForecast(fj) {
   };
 }
 
-/* landslýsing á kjörum (voters = kjördæmiþung vægi) */
+/* landslýsing á kjörum (atkvæðamassi = voters × turnout, v3.13) */
 function nationalImplied(fj) {
   var W = 0;
-  CONSTITUENCIES.forEach(function (c) { W += c.voters; });
+  CONSTITUENCIES.forEach(function (c) { W += c.voters * c.turnout; });
   var out = {};
   LETTER_ORDER.forEach(function (L, i) {
     var s = 0;
     CONSTITUENCIES.forEach(function (c) {
-      s += Number(fj.constituencies[c.id][L]) * c.voters;
+      s += Number(fj.constituencies[c.id][L]) * c.voters * c.turnout;
     });
     out[i] = s / W;
   });
