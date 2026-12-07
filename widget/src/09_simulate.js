@@ -42,7 +42,7 @@ function simulate(polls, sigmaNat, sigmaDist, seed) {
       }
       const share = row.map((v) => (v / tot) * 100);
       shares.push(share);
-      const w = CONSTITUENCIES[c].voters;
+      const w = CONSTITUENCIES[c].voters * CONSTITUENCIES[c].turnout; /* v3.13: atkvæðamassi = kjósendur × kosningaþátttaka */
       votesC.push(share.map((sh) => (sh / 100) * w));
       for (let i = 0; i < P; i++) natVotes[i] += (share[i] / 100) * w;
       allVotes += w;
@@ -156,12 +156,12 @@ function allocateSeats(polls) {
   const P = PARTIES.length;
   const C = CONSTITUENCIES.length;
   const votesC = CONSTITUENCIES.map((c, ci) =>
-    polls[c.id].map((sh) => (sh / 100) * c.voters));
+    polls[c.id].map((sh) => (sh / 100) * c.voters * c.turnout));
   const natVotes = new Array(P).fill(0);
   let allVotes = 0;
   for (let c = 0; c < C; c++) {
     for (let i = 0; i < P; i++) natVotes[i] += votesC[c][i];
-    allVotes += CONSTITUENCIES[c].voters;
+    allVotes += CONSTITUENCIES[c].voters * CONSTITUENCIES[c].turnout;
   }
   const natShare = natVotes.map((v) => (v / allVotes) * 100);
   const qualified = natShare.map((sh, i) => i !== NO_SEAT && sh >= NAT_THRESHOLD);
