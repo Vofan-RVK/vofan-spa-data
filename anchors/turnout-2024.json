@@ -1,0 +1,54 @@
+{
+  "source": "Hagstofa Íslands — Hagtíðindi: Alþingiskosningar 30. nóvember 2024, könnun í nóvember 2024 (birt 15.9.2025), myndir 5–9",
+  "url": "https://hagstofas3bucket.hagstofa.is/hagstofan/media/public/2025/9572a72b-76f3-481b-ba87-217bdf8858b5.pdf",
+  "election": "2024-11-30",
+  "note": "Kosningaþátttaka Alþingiskosninganna 2024 eftir kjördæmi, aldri og menntun. kjordaemi_total er heildarþátttaka hvers kjördæmis og gegnir þátttöluvægi í útreikningi atkvæðamassa kjördæma í widget (v3.13: voters × turnout, sjá anchors/turnout-2024.json). by_kjordaemi_3grp = þátttaka í þriggja aldursflokkum (18–34, 35–64, 65+). national_5yr = þátttaka landsins eftir fimm ára aldursflokkum. menntun = þátttaka eftir hæstu menntun. Tölurnar eru til viðmiðunar og greiningar; skipta út eftir næstu kosningar.",
+  "kjordaemi_total": {
+    "nv": 83.0,
+    "na": 79.9,
+    "s": 79.0,
+    "sv": 81.7,
+    "rvks": 79.1,
+    "rvkn": 78.8,
+    "all": 80.2
+  },
+  "electorate_2024": {
+    "nv": 22150,
+    "na": 31038,
+    "s": 40997,
+    "sv": 79088,
+    "rvks": 47617,
+    "rvkn": 47595,
+    "total": 268485
+  },
+  "by_kjordaemi_3grp": {
+    "nv": [70.6, 78.3, 86.6],
+    "na": [65.7, 74.0, 86.0],
+    "s": [67.5, 73.3, 84.7],
+    "sv": [73.8, 76.0, 85.9],
+    "rvks": [73.5, 73.2, 82.4],
+    "rvkn": [73.7, 74.3, 81.7],
+    "all": [71.6, 74.7, 84.5]
+  },
+  "national_5yr": {
+    "18-19": 72.3,
+    "20-24": 69.8,
+    "25-29": 73.0,
+    "30-34": 74.6,
+    "35-39": 74.9,
+    "40-44": 76.4,
+    "45-49": 79.6,
+    "50-54": 83.8,
+    "55-59": 86.5,
+    "60-64": 88.6,
+    "65-69": 90.2,
+    "70-74": 90.1,
+    "75-79": 89.1,
+    "80+": 78.5
+  },
+  "menntun": {
+    "Grunnskólapróf": 71.1,
+    "Framhaldsskólapróf": 81.3,
+    "Háskólapróf": 86.8
+  }
+}
