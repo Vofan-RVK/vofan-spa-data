@@ -90,13 +90,17 @@ function leaderOf(constit) {
   return best;
 }
 
+/* v3.13: kosningaþátttaka hvers kjördæmis við Alþingiskosningarnar 2024
+   (Hagstofa Íslands, Hagtíðindi 15.9.2025, mynd 5; sjá anchors/turnout-2024.json).
+   Atkvæðamassi kjördæmis = voters × turnout: kjördæmi með hærri þátttöku
+   vegur þyngri í landsútreikningi og jöfnunarsætaskipan, eins og á kosningadegi. */
 const CONSTITUENCIES = [
-  { id: "rvkn", abbr: "RN", name: "Reykjavíkurkjördæmi norður", short: "Reykjavík norður", seats: 9, total: 11, voters: 46073 },
-  { id: "rvks", abbr: "RS", name: "Reykjavíkurkjördæmi suður", short: "Reykjavík suður", seats: 9, total: 11, voters: 45584 },
-  { id: "sv", abbr: "SV", name: "Suðvesturkjördæmi", seats: 12, total: 14, voters: 69544 },
-  { id: "nv", abbr: "NV", name: "Norðvesturkjördæmi", seats: 6, total: 7, voters: 21521 },
-  { id: "na", abbr: "NA", name: "Norðausturkjördæmi", seats: 9, total: 10, voters: 29620 },
-  { id: "s", abbr: "SU", name: "Suðurkjördæmi", seats: 9, total: 10, voters: 36143 },
+  { id: "rvkn", abbr: "RN", name: "Reykjavíkurkjördæmi norður", short: "Reykjavík norður", seats: 9, total: 11, voters: 46073, turnout: 78.8 },
+  { id: "rvks", abbr: "RS", name: "Reykjavíkurkjördæmi suður", short: "Reykjavík suður", seats: 9, total: 11, voters: 45584, turnout: 79.1 },
+  { id: "sv", abbr: "SV", name: "Suðvesturkjördæmi", seats: 12, total: 14, voters: 69544, turnout: 81.7 },
+  { id: "nv", abbr: "NV", name: "Norðvesturkjördæmi", seats: 6, total: 7, voters: 21521, turnout: 83.0 },
+  { id: "na", abbr: "NA", name: "Norðausturkjördæmi", seats: 9, total: 10, voters: 29620, turnout: 79.9 },
+  { id: "s", abbr: "SU", name: "Suðurkjördæmi", seats: 9, total: 10, voters: 36143, turnout: 79.0 },
 ];
 
 const PARTIES = [
