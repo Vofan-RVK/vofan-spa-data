@@ -33,15 +33,15 @@ function mapForecast(fj) {
   };
 }
 
-/* landslýsing á kjörum (voters = kjördæmiþung vægi) */
+/* landslýsing á kjörum (atkvæðamassi = voters × turnout, v3.13) */
 function nationalImplied(fj) {
   var W = 0;
-  CONSTITUENCIES.forEach(function (c) { W += c.voters; });
+  CONSTITUENCIES.forEach(function (c) { W += c.voters * c.turnout; });
   var out = {};
   LETTER_ORDER.forEach(function (L, i) {
     var s = 0;
     CONSTITUENCIES.forEach(function (c) {
-      s += Number(fj.constituencies[c.id][L]) * c.voters;
+      s += Number(fj.constituencies[c.id][L]) * c.voters * c.turnout;
     });
     out[i] = s / W;
   });
