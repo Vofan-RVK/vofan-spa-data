@@ -15,6 +15,11 @@
     "V": 5.0,
     "O": 0.1
   },
-  "note": "Maskínukönnun um fylgi flokka á Alþingi, nóvembermæling; birt 21. nóvember 2026 (Vísir). O = 100 − útgefin tölur = 0,1. Vinnuvangar, úrtaksstærð og heimildartengill ekki útgefnir við skráningu; bætast skráð við um leið og þeir eru birtir (frávik frá append-only samþykkt eiganda 21.11.2026).",
-  "source": "https://www.visir.is/"
+  "fieldwork": {
+    "start": "2026-10-29",
+    "end": "2026-11-19"
+  },
+  "sample": 1772,
+  "note": "Maskínukönnun um fylgi flokka á Alþingi, nóvembermæling; birt 21. nóvember 2026 (Vísir). O = 100 − útgefin tölur = 0,1. Vinnuvangar og úrtak STAÐFEST í skýrslu Maskínu 2026-11 (PDF birt 4. desember 2026): tveir vinnuvangar, 29. október–5. nóvember og 13.–19. nóvember 2026; 1.772 svarendur afstöðu til flokks (92% alls svarenda; 4,3% skiluðu auðu, 1,1% myndu ekki kjósa, 2,6% vildu ekki gefa upp afstöðu). Netkönnun á þjóðhóp Þjóðgáttar Maskínu, dreginn með tilviljun úr Þjóðskrá, 18 ára og eldri; svör vigin samkvæmt mannfjöldatölum Hagstofunnar eftir kyni, aldri, búsetu og menntun. Víkmörk: S ±0,8 · D ±0,9 · M ±1,0 · C ±1,0 · B ±1,3 · V ±1,3 · F ±1,7 · J ±1,9 · P ±2,1. Tölur skýrslunnar stakstæðar: 493/395/267/164/149/89/86/74/55 svarendur (S/D/M/C/B/V/F/J/P).",
+  "source": "https://maskina.is/wp-content/uploads/2026/12/2026-11-Fylgi-Althingi_Maskinuskyrsla.pdf"
 }
