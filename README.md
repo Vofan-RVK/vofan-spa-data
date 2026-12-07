@@ -30,6 +30,13 @@ part of the calculator (d'Hondt seat allocation, equalisation seats,
 3000-draw simulation) runs in the visitor's browser; only the polling
 averages and the timestamp travel through this repo.
 
+Since v3.13 (December 2026) each constituency's vote mass in the seat
+calculator is `voters × turnout`, with turnout from the official 2024
+election statistics (`anchors/turnout-2024.json`): RVKN 78,8%,
+RVKS 79,1%, SV 81,7%, NV 83,0%, NA 79,9%, Suður 79,0%. A constituency
+that turns out more heavily weighs more in the national aggregate and
+the equalisation-seat arithmetic, as on election day.
+
 ## Layout
 
 | Path | Contents |
@@ -37,6 +44,7 @@ averages and the timestamp travel through this repo.
 | `polls/` | One JSON file per pollster release (append-only, never edited or deleted) |
 | `model/model.py` | The prediction model: `polls/` -> `public/forecast.json` |
 | `anchors/2024-results.json` | Official 2024 result per constituency (Hagstofa Íslands KOS02018); splits national polls across constituencies |
+| `anchors/turnout-2024.json` | Official 2024 turnout per constituency, age and education (Hagstofa Íslands Hagtíðindi); vote-mass weights in the widget seat calculator |
 | `public/forecast.json` | Published output; only the action writes here |
 | `.github/workflows/publish.yml` | Recompute + publish on every change to `polls/` or `model/` |
 | `widget/src/` | Widget JavaScript source in 16 ordered parts (see below) |
@@ -83,6 +91,21 @@ File name: `YYYY-MM-DD-<pollster>.json` (date = publication date).
   ```
 - `fieldwork`, `series` and any `note` are optional metadata; `pollster`,
   `published`, `scope` and `values` are required.
+- **Implied constituency files** (`YYYY-MM-DD-maskína-kjordaemi.json`) are
+  not classic polls. Maskína's monthly PDF publishes a respondent-
+  distribution table ("Bakgrunnur") by region; the region rows are mapped
+  onto the six constituencies with a fixed overlap matrix fitted on the
+  October 2024 report, which published both a region and a constituency
+  table: Reykjavík is split RVKN 51,6% / RVKS 48,4%, Norðurland maps
+  NA 77,2% / NV 16,4% / Suður 6,4%, and the other regions map 1:1
+  (Nágrannasveitarfélög → SV, Vesturland+Vestfirðir → NV, Austurland →
+  NA, Suðurland+Reykjanes → Suður). The map reproduces Maskína's own
+  October 2024 constituency table (SV exactly, other rows within 1
+  point); the N/S split inside Reykjavík is not captured, and the files
+  share respondents with the twin national file, so the 30-day
+  same-house damping applies to both. The `note` field carries the full
+  derivation (in Icelandic); series is
+  `Fylgi flokka á Alþingi — áleidd kjördæmaskipting`.
 
 ## Widget contract (`public/forecast.json`)
 
