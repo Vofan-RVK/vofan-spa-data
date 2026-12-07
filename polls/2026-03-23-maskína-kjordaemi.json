@@ -1,0 +1,87 @@
+{
+  "pollster": "Maskína",
+  "series": "Fylgi flokka á Alþingi — áleidd kjördæmaskipting",
+  "published": "2026-03-23",
+  "fieldwork": {
+    "start": "2026-02-26",
+    "end": "2026-03-19"
+  },
+  "scope": "constituency",
+  "values": {
+    "rvkn": {
+      "O": 0.0,
+      "B": 5.5,
+      "C": 17.4,
+      "D": 13.8,
+      "F": 3.9,
+      "J": 4.3,
+      "M": 14.3,
+      "P": 6.7,
+      "S": 28.7,
+      "V": 5.3
+    },
+    "rvks": {
+      "O": 0.0,
+      "B": 5.5,
+      "C": 17.4,
+      "D": 13.8,
+      "F": 3.9,
+      "J": 4.3,
+      "M": 14.3,
+      "P": 6.7,
+      "S": 28.7,
+      "V": 5.3
+    },
+    "sv": {
+      "O": 0.0,
+      "B": 6.7,
+      "C": 15.1,
+      "D": 17.0,
+      "F": 5.0,
+      "J": 3.4,
+      "M": 19.2,
+      "P": 4.5,
+      "S": 26.7,
+      "V": 2.3
+    },
+    "nv": {
+      "O": 0.0,
+      "B": 9.3,
+      "C": 13.2,
+      "D": 15.0,
+      "F": 8.4,
+      "J": 2.1,
+      "M": 22.8,
+      "P": 5.1,
+      "S": 19.6,
+      "V": 4.6
+    },
+    "na": {
+      "O": 0.0,
+      "B": 10.2,
+      "C": 7.9,
+      "D": 15.7,
+      "F": 7.7,
+      "J": 3.3,
+      "M": 20.5,
+      "P": 2.0,
+      "S": 25.4,
+      "V": 7.2
+    },
+    "s": {
+      "O": 0.0,
+      "B": 8.3,
+      "C": 8.9,
+      "D": 21.4,
+      "F": 9.0,
+      "J": 2.5,
+      "M": 23.3,
+      "P": 3.6,
+      "S": 19.2,
+      "V": 3.8
+    }
+  },
+  "sample": 2617,
+  "note": "ÁLEIÐ KJÖRDÆMASKIPTING — EKKI KLASSÍSK KÖNNUN. Byggð á sömu svarendum og 2026-03-23-maskína.json (landskönnun Maskínu, mars): búsetutafla bakgrunnurssíðna skýrslunnar („Upplýsingar um dreifingu svarenda eftir ólíkum hópum“) skipt í sex kjördæmi með fastri afföllun, aðhöppuð á tvíreyndartöflu skýrslunnar október 2024 (kjördæmi × flokkur ásamt búsetutafla): Reykjavík → RVKN 51,6% / RVKS 48,4% (úrtaksskipting; N/S-munur borgarinnar kemur því EKKI fram, báðar raðir erfa sömu borgarmynd); nágrannasveitarfélög → SV; Vesturland+Vestfirðir → NV; Austurland → NA; Suðurland+Reykjanes → Suður; Norðurland → NA 77,2% / NV 16,4% / Suður 6,4%. Afföllunin endurskapar eigin kjördæmatöflu Maskínu 2024-10 (SV nákvæmlega, aðrar raðir ≤1 pst) og staðfestir V-þéttní í NA samkvæmt Gallup. Bakgrunnurstaflan hefur níu flokka; O = 0,0. Áleiddur kjördæmafjöldi svarenda: rvkn 514, rvks 482, sv 673, nv 216, na 314, s 414.  Sama úrtak og tvíburaskrá landskönnunarinnar; vegið sem Maskína í blöndunni.",
+  "source": "https://maskina.is/wp-content/uploads/2026/03/2026-03-Fylgi-Althingi_Maskinuskyrsla.pdf"
+}
