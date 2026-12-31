@@ -1,0 +1,20 @@
+{
+  "pollster": "Maskína",
+  "series": "Fylgi flokka á Alþingi",
+  "published": "2026-12-29",
+  "scope": "national",
+  "values": {
+    "B": 7.4,
+    "C": 8.7,
+    "D": 21.5,
+    "F": 5.8,
+    "J": 4.2,
+    "M": 15.1,
+    "P": 3.9,
+    "S": 28.0,
+    "V": 5.5,
+    "O": -0.1
+  },
+  "note": "Maskínukönnun um fylgi flokka á Alþingi, desembermæling; birt 29. desember 2026 (Vísir). Tölur frá Vísir: S 28,0 D 21,5 M 15,1 C 8,7 B 7,4 F 5,8 V 5,5 J 4,2 P 3,9. O = 100 − útgefin tölur = −0,1 (útgefin tölur ganga upp í 100,1 veg námundunar) TÚLKUÐ. Vinnuvangar, úrtak og vikmörk ÓÞEKKT fram til vitnisburðar Maskínu (skýrsla ekki birt 31. desember 2026).",
+  "source": "https://www.visir.is/g/20262984173d/sam-fylking-heldur-en-hinir-stjornar-flokkarnir-helmingast"
+}
